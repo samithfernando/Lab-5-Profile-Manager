@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="sports_team_manager">Sports Team Manager</string>
+    <string name="team_name">Team Name</string>
+    <string name="team_address">Team Address</string>
+    <string name="please_enter_a_team_name">Please enter a team name</string>
+    <string name="please_enter_a_postal_code">Please enter a postal code</string>
+    <string name="open_in_google_maps">Open in Google Maps</string>
+    <string name="avatar">avatar</string>
+</resources>
