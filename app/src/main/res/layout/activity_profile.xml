@@ -77,7 +77,7 @@
                 android:layout_margin="10dp"
                 android:layout_weight="1"
                 android:onClick="setTeamIcon"
-                android:contentDescription="flag_ip"
+                android:contentDescription="flag_jp"
                 app:srcCompat="@drawable/flag_jp" />
 
             <ImageView
